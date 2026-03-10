@@ -1,0 +1,70 @@
+# Weather Dashboard 🌦
+
+A colorful Python desktop weather dashboard built using Tkinter.
+
+The application fetches real-time weather data and air quality information using APIs and displays it in a simple graphical interface.
+
+---
+
+## Features
+
+- City based weather search
+- Temperature display
+- Wind speed
+- Humidity
+- Cloud cover
+- Sunrise and sunset times
+- Air Quality Index (AQI)
+- Colorful GUI interface
+
+---
+
+## Technologies Used
+
+- Python
+- Tkinter
+- Requests
+- Open Meteo API
+
+---
+
+## Installation
+
+Clone the repository
+
+```bash
+git clone 
+```
+
+Move into the folder
+
+```bash
+cd weather-dashboard
+```
+
+Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application
+
+```bash
+python app.py
+```
+
+---
+
+## Screenshot
+
+![App Screenshot](Screenshots/Screenshot.png)
+
+---
+
+## Future Improvements
+
+- 7 day weather forecast
+- Weather icons
+- Temperature graphs
+- Auto location detection
